@@ -1,0 +1,16 @@
+# Ram Ledger - Python packages
+# Install with:  pip install -r requirements.txt
+#
+# NOT installable with pip (install separately, see README):
+#   - Tesseract OCR (Windows installer)
+#   - Ollama + the Gemma 4 model
+# tkinter, json, decimal, etc. ship with Python itself.
+
+customtkinter
+pillow
+opencv-python
+pytesseract
+pandas
+openpyxl
+matplotlib
+numpy
