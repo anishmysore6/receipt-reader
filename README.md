@@ -1,4 +1,4 @@
-# Ram Ledger
+# Ram Ledger 🧾
 
 **ENGR-126 Project 21: Receipt Reader.** Turn photos of receipts into a verified expense tracker.
 
